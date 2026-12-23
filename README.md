@@ -1,5 +1,9 @@
 # react-native-swipe-tutorial-kit
 
+[![CI](https://github.com/MehmetAlkaya23/swipe-tutorial-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/MehmetAlkaya23/swipe-tutorial-kit/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 Teach first-time users how to swipe, once.
 
 A small onboarding overlay for card-swipe interfaces (photo cleaners, dating
@@ -15,8 +19,10 @@ user has seen it.
 
 ## Install
 
+The package isn't on npm yet, so install it from GitHub:
+
 ```sh
-npm install react-native-swipe-tutorial-kit
+npm install github:MehmetAlkaya23/swipe-tutorial-kit
 # and a storage backend, if you don't have one yet
 npx expo install @react-native-async-storage/async-storage
 ```
