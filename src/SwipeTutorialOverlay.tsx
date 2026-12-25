@@ -18,7 +18,7 @@ import {
   describeHints,
   hintEndpoint,
 } from './motion';
-import { DEFAULT_THEME } from './theme';
+import { resolveTheme } from './theme';
 import type {
   RenderCard,
   SwipeHint,
@@ -103,7 +103,7 @@ export function SwipeTutorialOverlay({
   style,
   testID = 'swipe-tutorial',
 }: SwipeTutorialOverlayProps) {
-  const theme = { ...DEFAULT_THEME, ...themeOverrides };
+  const theme = resolveTheme(themeOverrides);
   const {
     swipeDuration = DEFAULT_TIMING.swipeDuration,
     holdDuration = DEFAULT_TIMING.holdDuration,
